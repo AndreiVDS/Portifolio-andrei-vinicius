@@ -1,22 +1,25 @@
 export const experience: { role: string; org: string; period: string; points: string[] }[] = [
   {
-    role: 'Junior IT Infrastructure Analyst',
-    org: 'Dalila Atêlie Têxtil',
-    period: 'Jan 2023 – Present',
+    role: 'Software Quality Analyst (QA)',
+    org: 'Geovendas (IBTECH)',
+    period: 'Jan 2026 – Jul 2026',
     points: [
-      'Infrastructure support for the company’s systems, machines and network.',
-      'Endpoint monitoring through internal tooling (Zabbix, Kaspersky, Webmin).',
-      'Python automations bridging Movidesk (support tickets) and the Consistem ERP / Notion, so the team triages tickets faster.',
-      'Phone / Anydesk support and onboarding / training for apprentices.',
+      'Designed and ran large suites of functional, regression and exploratory test cases — manual and automated — for web and mobile apps.',
+      'API testing with Postman and data validation straight in the database (SQL on PostgreSQL / MariaDB via DBeaver).',
+      'Automated repetitive checks with Selenium, later with AI-assisted tooling (Claude Code) driven by screens and references.',
+      'Read the code and data behind each feature to catch bugs before they reached the client; when possible, proposed the fix to the developers.',
+      'Owned the testing of large-account clients on my own; closed 30+ tickets in a single month. Stack: Java, Spring Boot, Vaadin 6 / 24, React.',
     ],
   },
   {
-    role: 'Quality Analyst (QA / Tester)',
-    org: 'Geovendas',
-    period: '~6 months',
+    role: 'Junior IT Infrastructure Technician',
+    org: 'Dalila Atêlie Têxtil',
+    period: 'Dec 2023 – Dec 2025',
     points: [
-      'Full-cycle manual and automated testing of Java web applications (Vaadin 24 / Vaadin 6, React).',
-      'Worked day to day in Eclipse and IntelliJ IDEA, filing and verifying issues.',
+      'Day-to-day support for the users of the Consistem ERP — so I know the system from the client side.',
+      'Windows Server and Linux, local network and cabling; endpoint monitoring with Zabbix and Kaspersky; help-desk tickets.',
+      'Python automations bridging Movidesk (support tickets), the ERP and Notion, so the team triages tickets faster.',
+      'Preventive and corrective maintenance, IT purchasing and quotes. Previously an administrative assistant at the same company.',
     ],
   },
   {
